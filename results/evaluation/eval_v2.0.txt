@@ -1,0 +1,26 @@
+estimate: results/trajectories/v2.0_tum.txt
+--------------------------------------------------------------------------------
+name:	v2.0_tum
+infos:	3006 poses, 600.857m path length, 299.821s duration
+--------------------------------------------------------------------------------
+name:	gt
+infos:	7638 poses, 293.700m path length, 300.747s duration
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	41.323264
+      mean	23.214542
+    median	21.499933
+       min	7.696484
+      rmse	24.914694
+       sse	1865329.612804
+       std	9.045829
+
+1 m: mean 0.8040 m = 80.402 %
+2 m: mean 1.2315 m = 61.573 %
+5 m: mean 2.4539 m = 49.078 %
+10 m: mean 4.0297 m = 40.297 %
+20 m: mean 7.3299 m = 36.650 %
+50 m: mean 15.9074 m = 31.815 %
+100 m: mean 27.4351 m = 27.435 %
+RPE average: 46.750 % over 7 distances
