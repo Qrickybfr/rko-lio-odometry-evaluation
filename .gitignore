@@ -1,0 +1,9 @@
+*.db3
+*.mcap
+*.bag
+*.zip
+*.mp4
+*.mkv
+*.webm
+__pycache__/
+rerun/
