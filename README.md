@@ -302,19 +302,17 @@ The trajectory files, evaluation reports, and plots are stored in the correspond
 To regenerate the estimated trajectories from the original Keble College 02 ROS 2 bag, run RKO-LIO in offline mode with the corresponding configuration file, topics, and base frame:
 
 ```bash
-ros2 launch rko_lio odometry.launch.py \
-  mode:=offline \
-  lidar_topic:=/hesai/pandar \
-  imu_topic:=/alphasense_driver_ros/imu \
-  base_frame:=base \
-  config_file:=config/v1.0.yaml \
-  bag_path:=/path/to/2024-03-12-keble-college-02 \
-  results_dir:=/path/to/results_out
+BAG=$HOME/spires/sequences/2024-03-12-keble-college-02/raw/ros2bag/1710255615_2024-03-12-15-00-16_0
+ros2 launch rko_lio odometry.launch.py mode:=offline autodetect:=false rviz:=false \
+  lidar_topic:=/hesai/pandar imu_topic:=/alphasense_driver_ros/imu base_frame:=base \
+  config_file:=$PWD/config/v1.0.yaml bag_path:=$BAG \
+  dump_results:=true results_dir:=$PWD/rerun run_name:=v1.0
+cp rerun/v1.0_0/v1.0_tum_0.txt results/trajectories/v1.0_tum.txt
 ```
 
-Replace `config/v1.0.yaml` with `config/v0.5.yaml` or `config/v2.0.yaml` for the other voxel-size runs. Use `rviz:=false` when measuring processing time without visualization overhead (and verify exact launch arguments for your installed package version with `ros2 launch rko_lio odometry.launch.py -s`).
+Replace `v1.0.yaml` with `v0.5.yaml` or `v2.0.yaml` for the other voxel-size runs, and change `run_name` and the copied file names (`rerun/v1.0_0/v1.0_tum_0.txt` and `results/trajectories/v1.0_tum.txt`) to match. Use `rviz:=false` when measuring processing time without visualization overhead (and verify exact launch arguments for your installed package version with `ros2 launch rko_lio odometry.launch.py -s`).
 
-Save the resulting TUM trajectory for each run to `results/trajectories/v0.5_tum.txt`, `results/trajectories/v1.0_tum.txt`, and `results/trajectories/v2.0_tum.txt`, then run the evaluation commands above.
+Then run the evaluation commands above.
 
 **Note:** The Oxford Spires dataset is not included in this repository.
 
