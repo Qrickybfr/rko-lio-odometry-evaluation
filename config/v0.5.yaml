@@ -1,0 +1,4 @@
+extrinsic_imu2base_quat_xyzw_xyz: [-0.00018996, -0.00260242, 0.69929977, 0.71482377, -0.00151982, 0.0046825, 0.0464216]
+extrinsic_lidar2base_quat_xyzw_xyz: [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.124]
+initialization_phase: false
+voxel_size: 0.5
