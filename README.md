@@ -6,6 +6,8 @@
 **Course:** Introduction to Robotics and Intelligent Systems (SECT-4301)  
 **Institution:** Addis Ababa University  
 **Academic Year:** 2026
+**Bonus Part Attempted:** Part 6 - Appendix B: Additional Analysis (Voxel-Size Sensitivity)
+
 
 ## 1. Project Overview
 
