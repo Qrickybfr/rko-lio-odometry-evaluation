@@ -320,9 +320,7 @@ Then run the evaluation commands above.
 
 The video demonstrates the RKO-LIO experimental setup, LiDAR and IMU processing, and mapping and trajectory visualization using RViz.
 
-[![RKO-LIO Experiment Recording](https://img.youtube.com/vi/uos2eSWymBg/maxresdefault.jpg)](https://youtu.be/uos2eSWymBg)
-
-[Watch the experiment recording](https://youtu.be/uos2eSWymBg)
+[Watch the RKO-LIO Experimental Demonstration on YouTube](https://youtu.be/aNJSU1dTmFA)
 
 ---
 
